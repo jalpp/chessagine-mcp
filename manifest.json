@@ -1,8 +1,8 @@
 {
   "manifest_version": "0.3",
   "name": "chessagine-mcp",
-  "version": "0.8.1",
-  "description": "ChessAgine MCP connects LLMs directly to live chess context Stockfish evaluation, board state, positional themes, ChessDB openings, Lichess games, and neural engines like Maia3, Leela, and Elite Leela. It also renders chess positions and full PGN games for deep visual analysis, turning language models into truly chess-aware agents.",
+  "version": "0.8.2",
+  "description": "ChessAgine MCP connects LLMs directly to live chess context Stockfish evaluation, board state, positional themes, ChessDB openings, Lichess games, and neural engines like Maia3, Leela, and Elite Leela. It also renders chess positions and full PGN games for deep visual analysis, providing LLMs access to richer chess domain knowledge.",
   "author": {
     "name": "Jalp",
     "url": "https://github.com/jalpp"
